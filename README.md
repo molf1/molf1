@@ -1,53 +1,39 @@
  <div align="center">
 
-# `molf1`
+# MOLF1
 
-*Hello, World.*
+`Hello, World!`
 
-`developer` · `linux enthusiast` · `open-source enjoyer`
+**Developer**
 
 </div>
 
 ---
 
-### `$ whoami`
+### About
 
-A developer with an interest in how things work, from low-level systems to interactive software.
+I'm a developer focused on building software, exploring new technologies, and improving my development skills.
 
-I enjoy building things, experimenting with technologies, and keeping my tools and environment clean and simple.
-
-### `$ technologies`
+### Tech Stack
 
 **Languages**
 
-`C#` · `TypeScript` · `JavaScript`
+`C#` `TypeScript` `JavaScript`
 
-**Tools & frameworks**
+**Frameworks & Tools**
 
-`Unity` · `Three.js` · `Vite` · `Git`
-
-**Environment**
-
-`Linux` · `Windows` · `PowerShell`
-
-### `$ interests`
-
-- Linux, Unix philosophy & desktop ricing
-- Software and game development
-- Open-source tools and self-hosted solutions
-- Local AI & automation
-- Minimalist design, music & guitar
+`Unity` `Three.js` `Vite` `Git`
 
 ---
 
 <div align="center">
 
 <a href="https://konturdev.pages.dev/">
-  <img src="https://img.shields.io/badge/website-Kontur-555555?style=flat-square&logo=googlechrome&logoColor=white" alt="Kontur website"/>
+  <img src="https://img.shields.io/badge/Website-Kontur-555555?style=flat-square" alt="Kontur website"/>
 </a>
 
 <br/><br/>
 
-<sub><i>Per aspera ad astra.</i></sub>
+<sub>— molf1</sub>
 
 </div>
